@@ -1,0 +1,214 @@
+[
+  {
+    "rule_id": "CONF-01",
+    "condition_ids": [
+      "COND-12",
+      "COND-07"
+    ],
+    "severity": "High",
+    "title": "Osteoporosis + Lower Back Pain: Avoid Spinal Flexion & Forceful Twists",
+    "warning_message": "Exercises commonly used for general lower back pain—such as knee-to-chest hugs, seated forward folds, or deep lumbar twists—place compressive load on the anterior vertebral bodies and are contraindicated in Osteoporosis / Low Bone Density.",
+    "flagged_safety_tags": [
+      "spinal_flexion",
+      "spinal_twist"
+    ],
+    "guidance_action": "Exclude spinal flexion and forceful twist exercises; prioritise neutral-spine walking, supported bird-dog, and clinician-approved back-extensor strengthening."
+  },
+  {
+    "rule_id": "CONF-02",
+    "condition_ids": [
+      "COND-12",
+      "COND-22"
+    ],
+    "severity": "High",
+    "title": "Osteoporosis + Constipation: Avoid Loaded Abdominal Crunches & Deep Seated Twists",
+    "warning_message": "Supine knee-to-chest compression and deep spinal twists sometimes suggested for abdominal mobility can increase vertebral fracture risk when Osteoporosis is present.",
+    "flagged_safety_tags": [
+      "spinal_flexion",
+      "spinal_twist"
+    ],
+    "guidance_action": "Rely on upright brisk walking, gentle neutral-spine pelvic floor relaxation, and dietary/hydration strategies rather than deep spinal flexion or twisting poses."
+  },
+  {
+    "rule_id": "CONF-03",
+    "condition_ids": [
+      "COND-12",
+      "COND-27"
+    ],
+    "severity": "High",
+    "title": "Osteoporosis + Posture/Sedentary Discomfort: Modify Seated Twists & Forward Bends",
+    "warning_message": "Standard desk upper-body twists and forward-bending stretches must be modified to keep the spine elongated and avoid end-range lumbar rotation or flexion in Osteoporosis.",
+    "flagged_safety_tags": [
+      "spinal_flexion",
+      "spinal_twist"
+    ],
+    "guidance_action": "Focus on upright chest-opening stretches, chin retractions, and standing posture resets without spinal rounding or end-range twisting."
+  },
+  {
+    "rule_id": "CONF-04",
+    "condition_ids": [
+      "COND-06",
+      "COND-04"
+    ],
+    "severity": "High",
+    "title": "Heart-related Conditions + Hypertension: Strict Medical Clearance & No Breath-Holding",
+    "warning_message": "Combining stable heart disease and high blood pressure increases cardiovascular risk during unmonitored exertion, isometric straining, or abrupt postural transitions.",
+    "flagged_safety_tags": [
+      "resistance_load",
+      "mild_inversion",
+      "moderate_aerobic"
+    ],
+    "guidance_action": "Obtain cardiologist clearance or enrol in supervised Cardiac Rehabilitation. Never hold your breath (avoid Valsalva manoeuvre), avoid head-below-heart inversions, and rise slowly from floor positions."
+  },
+  {
+    "rule_id": "CONF-05",
+    "condition_ids": [
+      "COND-01",
+      "COND-06"
+    ],
+    "severity": "High",
+    "title": "Type 1 Diabetes + Heart-related Conditions: Dual Glucose & Cardiac Monitoring",
+    "warning_message": "Hypoglycaemia symptoms (sweating, palpitations, dizziness) can mimic or mask cardiac warning signs, and autonomous neuropathy can blunt heart-rate responses.",
+    "flagged_safety_tags": [
+      "moderate_aerobic",
+      "resistance_load",
+      "blood_glucose_monitoring"
+    ],
+    "guidance_action": "Exercise under medical guidance (ideally supervised cardiac rehab), monitor blood glucose before and after sessions, and use perceived exertion (Talk Test) rather than heart-rate formulas alone."
+  },
+  {
+    "rule_id": "CONF-06",
+    "condition_ids": [
+      "COND-12",
+      "COND-09"
+    ],
+    "severity": "Moderate",
+    "title": "Osteoporosis + Knee Osteoarthritis: Balance Weight-Bearing & Joint Offloading",
+    "warning_message": "Weight-bearing impact stimulates bone density for osteoporosis, whereas higher impact or deep knee flexion can aggravate knee osteoarthritis.",
+    "flagged_safety_tags": [
+      "weight_bearing_lower_limb",
+      "floor_transfer"
+    ],
+    "guidance_action": "Choose flat, cushioned-surface walking, shallow supported mini-squats, and chair-assisted balance drills rather than deep squats, jumping, or kneeling floor transitions."
+  },
+  {
+    "rule_id": "CONF-07",
+    "condition_ids": [
+      "COND-12",
+      "COND-14"
+    ],
+    "severity": "Moderate",
+    "title": "Osteoporosis + Plantar Fasciitis: Foot-Friendly Bone Loading Needed",
+    "warning_message": "Prolonged standing or brisk walking recommended for bone health can aggravate acute heel pain in Plantar Fasciitis.",
+    "flagged_safety_tags": [
+      "weight_bearing_lower_limb"
+    ],
+    "guidance_action": "Use cushioned supportive shoes, shorten walking bouts during heel flares, and emphasise seated resistance training and cycling until plantar heel pain settles."
+  },
+  {
+    "rule_id": "CONF-08",
+    "condition_ids": [
+      "COND-11",
+      "COND-09"
+    ],
+    "severity": "Moderate",
+    "title": "Rheumatoid Arthritis + Osteoarthritis: Flare-Responsive Joint Loading",
+    "warning_message": "Resistance training benefits osteoarthritis, but during active inflammatory Rheumatoid Arthritis flares, loaded joint exercises can increase swelling and pain.",
+    "flagged_safety_tags": [
+      "resistance_load",
+      "weight_bearing_lower_limb"
+    ],
+    "guidance_action": "Prioritise warm-water aquatic exercise and unloaded range-of-motion drills during RA flares; reintroduce progressive resistance only when joint inflammation is quiescent."
+  },
+  {
+    "rule_id": "CONF-09",
+    "condition_ids": [
+      "COND-16",
+      "COND-06"
+    ],
+    "severity": "High",
+    "title": "COPD + Heart-related Conditions: Supervised Cardiopulmonary Rehabilitation Priority",
+    "warning_message": "Co-existing COPD and cardiac disease create overlapping causes of shortness of breath, chest tightness, and low exercise tolerance.",
+    "flagged_safety_tags": [
+      "moderate_aerobic",
+      "resistance_load",
+      "supervised_rehab_preferred"
+    ],
+    "guidance_action": "Do not begin an unsupervised moderate-to-vigorous programme. Seek physician clearance for supervised Pulmonary or Cardiac Rehabilitation with monitored pacing."
+  },
+  {
+    "rule_id": "CONF-10",
+    "condition_ids": [
+      "COND-15",
+      "COND-23"
+    ],
+    "severity": "Moderate",
+    "title": "Asthma + Migraine: Gradual Warm-Up, Hydration & Trigger Avoidance",
+    "warning_message": "Sudden exertion, cold dry air, or overheating can simultaneously trigger exercise-induced bronchoconstriction and migraine attacks.",
+    "flagged_safety_tags": [
+      "moderate_aerobic",
+      "mild_inversion"
+    ],
+    "guidance_action": "Use a 10–15 minute gradual warm-up in a temperate indoor environment, maintain hydration, keep a reliever inhaler accessible, and avoid abrupt vigorous sprints or head-down inversions."
+  },
+  {
+    "rule_id": "CONF-11",
+    "condition_ids": [
+      "COND-24",
+      "COND-02"
+    ],
+    "severity": "Moderate",
+    "title": "Fibromyalgia + Type 2 Diabetes: Gradual Pacing Toward Aerobic Targets",
+    "warning_message": "Standard 150-minute/week diabetes targets can trigger post-exertional pain flares if ramped up too quickly in someone with Fibromyalgia.",
+    "flagged_safety_tags": [
+      "moderate_aerobic",
+      "resistance_load"
+    ],
+    "guidance_action": "Adopt Fibromyalgia \"start low, go slow\" pacing (e.g., 5–10 minute gentle walks or warm-water movement) and build frequency gradually toward metabolic guidelines under clinical guidance."
+  },
+  {
+    "rule_id": "CONF-12",
+    "condition_ids": [
+      "COND-25",
+      "COND-01"
+    ],
+    "severity": "Moderate",
+    "title": "Balance Problems + Type 1 Diabetes: Fall Risk from Neuropathy or Hypoglycaemia",
+    "warning_message": "Low blood glucose or diabetic peripheral neuropathy can acutely impair balance and increase fall risk during standing exercises.",
+    "flagged_safety_tags": [
+      "weight_bearing_lower_limb",
+      "blood_glucose_monitoring"
+    ],
+    "guidance_action": "Confirm safe blood glucose before standing balance drills, wear closed-toe non-slip supportive footwear, and keep a sturdy counter or chair within reach at all times."
+  },
+  {
+    "rule_id": "CONF-13",
+    "condition_ids": [
+      "COND-13",
+      "COND-07"
+    ],
+    "severity": "Moderate",
+    "title": "Shoulder Pain + Lower Back Pain: Modify Weight-Bearing on Hands",
+    "warning_message": "Quadruped back-mobility exercises (such as Cat-Cow or Bird-Dog) place load through the wrists and shoulders, which can aggravate acute shoulder pain or rotator cuff irritation.",
+    "flagged_safety_tags": [
+      "upper_limb_elevation",
+      "floor_transfer"
+    ],
+    "guidance_action": "Perform seated Cat-Cow or supine pelvic tilts instead of hands-and-knees postures until shoulder load tolerance improves."
+  },
+  {
+    "rule_id": "CONF-14",
+    "condition_ids": [
+      "COND-04",
+      "COND-23"
+    ],
+    "severity": "Moderate",
+    "title": "High Blood Pressure + Migraine: Avoid Head-Below-Heart Inversions & Straining",
+    "warning_message": "Head-down yoga postures and isometric straining can elevate cranial and systemic blood pressure, potentially worsening hypertension precautions or throbbing migraine symptoms.",
+    "flagged_safety_tags": [
+      "mild_inversion",
+      "resistance_load"
+    ],
+    "guidance_action": "Keep the head level with or above the heart during stretches, breathe continuously, and choose upright walking or restorative supine breathing."
+  }
+]

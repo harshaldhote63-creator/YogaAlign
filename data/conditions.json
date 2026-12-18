@@ -1,0 +1,245 @@
+[
+  {
+    "condition_id": "COND-01",
+    "condition_name": "Type 1 Diabetes",
+    "condition_category": "Diabetes & Metabolic Health",
+    "short_description": "Autoimmune metabolic condition requiring exogenous insulin therapy; physical activity supports cardiovascular and muscular health but demands structured blood glucose and insulin management.",
+    "general_safety_note": "Always check blood glucose before, during (for longer sessions), and after exercise. Keep fast-acting carbohydrates nearby. Avoid vigorous exercise if blood glucose is elevated with positive ketones. Inspect feet daily if peripheral neuropathy is present, and consult your diabetes care team before changing exercise routines.",
+    "requires_medical_clearance_priority": "High",
+    "evidence_gap_note": "While aerobic and resistance exercise are strongly supported for cardiovascular health in Type 1 diabetes, direct clinical trial evidence for specific yoga sequences improving HbA1c in Type 1 diabetes remains limited."
+  },
+  {
+    "condition_id": "COND-02",
+    "condition_name": "Type 2 Diabetes",
+    "condition_category": "Diabetes & Metabolic Health",
+    "short_description": "Metabolic condition characterised by insulin resistance and elevated blood glucose where structured aerobic, resistance, and reduced sedentary time support glycaemic and cardiovascular health.",
+    "general_safety_note": "Individuals using insulin or sulfonylureas should monitor blood glucose around exercise to reduce hypoglycaemia risk. Those with peripheral neuropathy, retinopathy, or cardiovascular complications require medical clearance and tailored footwear or low-impact adaptations.",
+    "requires_medical_clearance_priority": "Moderate",
+    "evidence_gap_note": "Aerobic and resistance training have strong clinical guideline evidence; yoga shows supportive complementary benefits for stress and flexibility, though evidence for yoga as a standalone glycaemic intervention is moderate and variable."
+  },
+  {
+    "condition_id": "COND-03",
+    "condition_name": "Prediabetes",
+    "condition_category": "Diabetes & Metabolic Health",
+    "short_description": "Elevated blood glucose levels above normal ranges but below the diagnostic threshold for Type 2 diabetes; regular physical activity improves insulin sensitivity and overall cardiometabolic health.",
+    "general_safety_note": "Start gradually if previously inactive and check with a primary care clinician if you have co-existing cardiovascular risk factors, joint pain, or hypertension. Focus on sustainable activity rather than extreme exertion.",
+    "requires_medical_clearance_priority": "Standard",
+    "evidence_gap_note": "Strong evidence supports brisk walking, aerobic activity, resistance exercise, and breaking up sitting time. Specific yoga pose prescriptions for prediabetes remain emerging."
+  },
+  {
+    "condition_id": "COND-04",
+    "condition_name": "High Blood Pressure (Hypertension)",
+    "condition_category": "Cardiovascular Health",
+    "short_description": "Persistently elevated arterial blood pressure where regular moderate aerobic activity, dynamic resistance training, and relaxation practices support blood pressure management alongside clinical care.",
+    "general_safety_note": "Avoid breath-holding (Valsalva manoeuvre) during strength or yoga postures, as it can cause sharp transient spikes in blood pressure. Avoid starting unmonitored exercise if resting blood pressure is severely elevated (e.g., >=180/110 mmHg); seek medical evaluation first. Stand up slowly after floor exercises if taking antihypertensive medication.",
+    "requires_medical_clearance_priority": "High",
+    "evidence_gap_note": "Dynamic aerobic and moderate resistance exercise have strong guideline backing. Slow breathing and gentle yoga show modest adjunctive blood-pressure reductions, but do not replace prescribed antihypertensive medication."
+  },
+  {
+    "condition_id": "COND-05",
+    "condition_name": "High Cholesterol",
+    "condition_category": "Diabetes & Metabolic Health",
+    "short_description": "Elevated blood lipid levels (such as LDL cholesterol or triglycerides) where consistent aerobic exercise and strength training support healthier lipid profiles and cardiovascular protection.",
+    "general_safety_note": "Physical activity supports overall lipid health alongside nutrition and prescribed lipid-lowering therapy; do not stop prescribed medications. Seek medical assessment prior to vigorous activity if you have known atherosclerotic disease or chest symptoms.",
+    "requires_medical_clearance_priority": "Standard",
+    "evidence_gap_note": "Evidence for aerobic activity improving HDL and lowering triglycerides is well established; yoga-specific evidence for directly lowering LDL cholesterol is limited and primarily reflects general activity and stress reduction."
+  },
+  {
+    "condition_id": "COND-06",
+    "condition_name": "Heart-related Conditions (including stable coronary artery disease)",
+    "condition_category": "Cardiovascular Health",
+    "short_description": "Chronic cardiac conditions including stable coronary artery disease or post-event recovery where medically cleared, progressive exercise and supervised cardiac rehabilitation are central to safe conditioning.",
+    "general_safety_note": "Medical evaluation and cardiologist clearance are essential before starting or changing exercise. Formal supervised Cardiac Rehabilitation is strongly recommended after cardiac events, procedures, or heart failure diagnoses. Stop immediately and seek urgent medical help for chest pain, pressure, dizziness, faintness, irregular heartbeat, or unusual shortness of breath.",
+    "requires_medical_clearance_priority": "High",
+    "evidence_gap_note": "Supervised cardiac rehabilitation and graded aerobic walking have robust evidence. Gentle chair yoga and relaxation practices are emerging adjuncts for stress and quality of life but must never replace cardiac rehabilitation."
+  },
+  {
+    "condition_id": "COND-07",
+    "condition_name": "Lower Back Pain",
+    "condition_category": "Musculoskeletal Health",
+    "short_description": "Common non-specific acute or chronic lumbar discomfort where gentle mobility, core stabilisation, walking, and adapted yoga are recommended over prolonged bed rest.",
+    "general_safety_note": "Stop any movement causing sharp, shooting, or radiating leg pain. Seek urgent medical attention for red-flag symptoms such as numbness in the groin/saddle area, progressive leg weakness, fever, or new loss of bladder or bowel control.",
+    "requires_medical_clearance_priority": "Moderate",
+    "evidence_gap_note": "Strong clinical and Cochrane systematic review evidence supports walking, gentle mobility, core exercises, and structured yoga for chronic non-specific low back pain; no single exercise is proven best for every back-pain presentation."
+  },
+  {
+    "condition_id": "COND-08",
+    "condition_name": "Neck Pain and Stiffness",
+    "condition_category": "Musculoskeletal Health",
+    "short_description": "Cervical muscular tightness, stiffness, or postural discomfort responsive to slow, pain-free range-of-motion drills, scapular strengthening, and gentle yoga-informed neck mobility.",
+    "general_safety_note": "Move slowly within a comfortable range; never force the neck into pain or perform rapid neck circles. Seek medical assessment if neck pain follows trauma, or is accompanied by arm numbness, tingling, weakness, severe headache, or fever.",
+    "requires_medical_clearance_priority": "Moderate",
+    "evidence_gap_note": "Physiotherapy range-of-motion and deep neck flexor exercises (chin retractions) are well supported by NHS clinical pathways; NCCIH notes modest emerging evidence for gentle yoga in non-specific chronic neck pain."
+  },
+  {
+    "condition_id": "COND-09",
+    "condition_name": "Knee Osteoarthritis",
+    "condition_category": "Musculoskeletal Health",
+    "short_description": "Degenerative joint condition of the knee where targeted quadriceps and hip strengthening, low-impact aerobic exercise, aquatic activity, and modified balance work reduce pain and support joint function.",
+    "general_safety_note": "Avoid deep loaded knee bends or high-impact jumping if they provoke sharp joint pain or swelling. Mild muscle fatigue is expected, but if joint pain worsens for more than 2 hours after exercise, reduce intensity and consult a physiotherapist.",
+    "requires_medical_clearance_priority": "Moderate",
+    "evidence_gap_note": "ACR/Arthritis Foundation guidelines strongly recommend aerobic, quadriceps strengthening, aquatic exercise, and Tai Chi; adapted chair/prop yoga has conditional, supportive evidence."
+  },
+  {
+    "condition_id": "COND-10",
+    "condition_name": "Hip Osteoarthritis",
+    "condition_category": "Musculoskeletal Health",
+    "short_description": "Degenerative joint condition of the hip where low-impact aerobic movement, gluteal/hip abductor strengthening, aquatic therapy, and gentle range-of-motion exercises support mobility and daily function.",
+    "general_safety_note": "Work within a pain-free hip range of motion and avoid forcing deep hip flexion or extreme external rotation. Individuals who have undergone hip replacement surgery must follow their surgeon’s specific movement precautions.",
+    "requires_medical_clearance_priority": "Moderate",
+    "evidence_gap_note": "ACR guidelines strongly recommend land-based and aquatic aerobic and strengthening exercise for hip osteoarthritis. Evidence specifically for yoga poses in hip osteoarthritis is more limited than for knee osteoarthritis."
+  },
+  {
+    "condition_id": "COND-11",
+    "condition_name": "Rheumatoid Arthritis",
+    "condition_category": "Musculoskeletal Health",
+    "short_description": "Systemic autoimmune inflammatory arthritis affecting joints and connective tissue; consistent, flare-adapted aerobic, resistance, aquatic, and mind-body exercise supports joint function alongside DMARD therapy.",
+    "general_safety_note": "Exercise complements—and never replaces—disease-modifying rheumatologic medication. During active joint flares with heat and swelling, shift to gentle range-of-motion movements and avoid heavy joint loading. Consult a rheumatologist or physical therapist if cervical spine involvement or joint instability exists.",
+    "requires_medical_clearance_priority": "High",
+    "evidence_gap_note": "The 2022 ACR Integrative Guideline strongly recommends consistent engagement in exercise and conditionally recommends aerobic, aquatic, resistance, and mind-body (yoga/tai chi) exercise adapted to disease activity."
+  },
+  {
+    "condition_id": "COND-12",
+    "condition_name": "Osteoporosis and Low Bone Density",
+    "condition_category": "Musculoskeletal Health",
+    "short_description": "Reduced bone mineral density increasing fragility fracture risk, especially in the spine, hip, and wrist; spine-safe weight-bearing, progressive resistance, posture extension, and balance training are prioritised.",
+    "general_safety_note": "Avoid deep or loaded forward spinal flexion (e.g., sit-ups, toe touches, rounded-back forward folds) and forceful spinal twists, as these increase vertebral compression fracture risk. High-impact jumping should be avoided if fracture risk is high. Always consult a physician or bone-health physical therapist.",
+    "requires_medical_clearance_priority": "High",
+    "evidence_gap_note": "Strong guideline evidence supports weight-bearing aerobic exercise, resistance training, back extensor work, and balance training. Standard yoga sequences frequently include unsafe forward bends and deep twists, so only spine-neutral modified yoga should be used."
+  },
+  {
+    "condition_id": "COND-13",
+    "condition_name": "Shoulder Pain and Stiffness",
+    "condition_category": "Musculoskeletal Health",
+    "short_description": "Musculoskeletal shoulder discomfort or restricted range of motion (such as rotator cuff irritation or adhesive capsulitis) addressed with graded pendulum, mobility, and scapular-stabilisation exercises.",
+    "general_safety_note": "Avoid forcing overhead elevation or weight-bearing on hands (such as downward dog or planks) when shoulder pain is acute. Seek medical assessment if shoulder pain followed an injury/dislocation or involves sudden weakness.",
+    "requires_medical_clearance_priority": "Moderate",
+    "evidence_gap_note": "NHS musculoskeletal physiotherapy protocols strongly support pendulum swings, assisted elevation, and isometric/band external rotation. Evidence for specific yoga poses in acute shoulder pathology is limited and requires careful load modification."
+  },
+  {
+    "condition_id": "COND-14",
+    "condition_name": "Plantar Fasciitis (Heel Pain)",
+    "condition_category": "Musculoskeletal Health",
+    "short_description": "Irritation of the plantar fascia along the sole of the foot causing heel pain, especially on first steps; targeted plantar-fascia stretching, calf stretching, foot strengthening, and low-impact offloading aid recovery.",
+    "general_safety_note": "Wear cushioned, supportive footwear rather than walking barefoot on hard floors during flare-ups. Temporarily replace high-impact running or prolonged standing with cycling or swimming if heel pain intensifies.",
+    "requires_medical_clearance_priority": "Standard",
+    "evidence_gap_note": "NHS and physiotherapy clinical protocols strongly support plantar-fascia-specific stretches, gastrocnemius/soleus stretches, and intrinsic foot strengthening; yoga poses are used primarily as modified stretches rather than standalone clinical therapy."
+  },
+  {
+    "condition_id": "COND-15",
+    "condition_name": "Asthma",
+    "condition_category": "Respiratory Health",
+    "short_description": "Chronic inflammatory airway condition where regular aerobic conditioning, gradual warm-ups, and controlled breathing support cardiopulmonary fitness alongside prescribed controller and reliever inhalers.",
+    "general_safety_note": "Exercise never replaces prescribed asthma inhalers or an asthma action plan. Keep your reliever inhaler accessible during every session, warm up gradually for 10–15 minutes, and avoid exercising outdoors during high pollen, pollution, or very cold dry air if these trigger symptoms. Stop immediately if wheezing, chest tightness, or severe breathlessness occurs.",
+    "requires_medical_clearance_priority": "High",
+    "evidence_gap_note": "Regular aerobic fitness and structured warm-ups are well supported by Asthma + Lung UK and NHS guidance. Breathing retraining and yoga may improve quality of life and symptom perception, though evidence for altering lung function directly is limited."
+  },
+  {
+    "condition_id": "COND-16",
+    "condition_name": "COPD (Chronic Obstructive Pulmonary Disease)",
+    "condition_category": "Respiratory Health",
+    "short_description": "Progressive airflow limitation where supervised pulmonary rehabilitation, paced walking, upper/lower-body strengthening, and breathlessness-control techniques improve exercise tolerance and daily independence.",
+    "general_safety_note": "Consult your respiratory clinician or GP before starting exercise and ask about referral to a formal Pulmonary Rehabilitation programme. Never discontinue prescribed bronchodilators or oxygen therapy. Stop immediately if experiencing chest pain, severe breathlessness, dizziness, or bluish lips/fingers.",
+    "requires_medical_clearance_priority": "High",
+    "evidence_gap_note": "Supervised Pulmonary Rehabilitation and paced walking have gold-standard clinical evidence. Pursed-lip breathing and gentle seated yoga/Tai Chi show supportive benefits for breathlessness management and quality of life."
+  },
+  {
+    "condition_id": "COND-17",
+    "condition_name": "Stress",
+    "condition_category": "Mental Well-Being",
+    "short_description": "Physiological and psychological tension response to life demands; regular aerobic movement, yoga, mindfulness-based stretching, and slow diaphragmatic breathing support nervous-system regulation and coping.",
+    "general_safety_note": "Physical activity is a supportive self-management strategy, not a replacement for professional mental healthcare when chronic stress impairs daily functioning or causes burnout. Choose enjoyable, non-punitive pacing.",
+    "requires_medical_clearance_priority": "Standard",
+    "evidence_gap_note": "WHO, NIMH, and NCCIH report consistent evidence supporting aerobic activity, yoga, and relaxation breathing for reducing perceived stress and physical tension."
+  },
+  {
+    "condition_id": "COND-18",
+    "condition_name": "Anxiety Symptoms",
+    "condition_category": "Mental Well-Being",
+    "short_description": "Persistent worry, restlessness, or autonomic arousal symptoms where regular aerobic movement, yoga, and paced breathing practices can support symptom relief alongside evidence-based clinical care.",
+    "general_safety_note": "Exercise does not cure anxiety disorders or replace psychotherapy or prescribed medication. Some individuals sensitive to elevated heart rate during panic may prefer starting with gentle walking, stretching, or slow breathwork before progressing to higher-intensity cardio.",
+    "requires_medical_clearance_priority": "Standard",
+    "evidence_gap_note": "NIMH and NCCIH highlight supportive clinical evidence for aerobic exercise and yoga in easing mild-to-moderate anxiety symptoms; severe or panic-predominant anxiety requires clinical care."
+  },
+  {
+    "condition_id": "COND-19",
+    "condition_name": "Low Mood and Depression Support",
+    "condition_category": "Mental Well-Being",
+    "short_description": "Persistent low mood, fatigue, or depressive symptoms where structured aerobic activity, walking, resistance exercise, and mind-body practices serve as evidence-backed adjuncts to professional treatment.",
+    "general_safety_note": "Exercise does not cure clinical depression or replace therapy or medical treatment. If you experience severe depressive symptoms, hopelessness, or thoughts of self-harm, contact a healthcare professional or crisis helpline immediately.",
+    "requires_medical_clearance_priority": "Moderate",
+    "evidence_gap_note": "NHS, WHO, and NIMH note strong evidence supporting regular physical activity (especially walking, aerobic, and strength training) for improving mood and supporting mild-to-moderate depression care; yoga is supported as a complementary practice."
+  },
+  {
+    "condition_id": "COND-20",
+    "condition_name": "PCOS (Polycystic Ovary Syndrome)",
+    "condition_category": "Women's Health",
+    "short_description": "Endocrine-metabolic condition where regular aerobic activity, strength training, and reduced sedentary time are first-line lifestyle supports for metabolic health, fitness, and psychological well-being regardless of body weight.",
+    "general_safety_note": "Exercise supports cardiometabolic health and well-being in PCOS but does not cure the underlying endocrine condition. International guidelines emphasise sustainable, enjoyable movement without restrictive or weight-stigmatising targets.",
+    "requires_medical_clearance_priority": "Standard",
+    "evidence_gap_note": "The 2023 International Evidence-Based PCOS Guideline states that no single exercise type or intensity is proven superior; aerobic and resistance guidelines are strongly supported, while yoga-specific evidence is emerging primarily for stress and quality of life."
+  },
+  {
+    "condition_id": "COND-21",
+    "condition_name": "Menstrual Cramps",
+    "condition_category": "Women's Health",
+    "short_description": "Primary dysmenorrhoea (menstrual pelvic and lower-back cramping) where gentle aerobic movement, walking, light stretching, and restorative yoga may help ease discomfort and muscle tension.",
+    "general_safety_note": "Keep intensity comfortable during heavier flow or fatigue days. Severe, progressively worsening, or debilitating pelvic pain should be evaluated by a clinician to rule out secondary causes such as endometriosis or fibroids.",
+    "requires_medical_clearance_priority": "Standard",
+    "evidence_gap_note": "A Cochrane systematic review (Armour et al., 2019) found low-quality evidence that regular exercise (low- and high-intensity, including yoga and stretching) may meaningfully reduce menstrual pain intensity, and NHS recommends gentle exercise as safe symptom support."
+  },
+  {
+    "condition_id": "COND-22",
+    "condition_name": "Constipation",
+    "condition_category": "Digestive & Neurological",
+    "short_description": "Infrequent or difficult bowel movements where general physical activity, regular walking, and gentle core/abdominal mobility support gut motility alongside hydration and dietary fibre.",
+    "general_safety_note": "Physical activity supports healthy digestion alongside adequate fluid and fibre intake; no specific yoga pose cures constipation. Seek medical assessment for sudden persistent changes in bowel habits, unexplained weight loss, severe abdominal pain, or rectal bleeding.",
+    "requires_medical_clearance_priority": "Standard",
+    "evidence_gap_note": "NIDDK and NHS identify general regular physical activity (such as walking) as supportive for bowel motility. Evidence for individual yoga twists or poses specifically treating constipation is limited and emerging."
+  },
+  {
+    "condition_id": "COND-23",
+    "condition_name": "Migraine",
+    "condition_category": "Digestive & Neurological",
+    "short_description": "Recurrent neurological headache disorder where regular, consistent moderate aerobic activity, relaxation breathing, and gentle yoga may support lower attack frequency and stress regulation between episodes.",
+    "general_safety_note": "Sudden intense exertion, dehydration, overheating, or skipped meals can trigger migraines in some people. Warm up gradually, stay hydrated, and rest rather than forcing vigorous workouts during an active migraine attack. Exercise does not cure migraine.",
+    "requires_medical_clearance_priority": "Moderate",
+    "evidence_gap_note": "NINDS notes regular physical activity and stress management can help reduce migraine frequency; NCCIH notes modest, emerging clinical evidence that yoga as an adjunct may reduce headache frequency and intensity."
+  },
+  {
+    "condition_id": "COND-24",
+    "condition_name": "Fibromyalgia",
+    "condition_category": "Other Physical Concerns",
+    "short_description": "Chronic widespread musculoskeletal pain and fatigue syndrome where carefully paced (\"start low, go slow\") low-impact aerobic exercise, warm-water aquatic therapy, and gentle strength/flexibility work improve function.",
+    "general_safety_note": "Overexertion can provoke symptom flares; begin with short, gentle bouts and increase volume very gradually. Do not push through severe flares—scale back to light range-of-motion movement and consult a rheumatologist or physical therapist.",
+    "requires_medical_clearance_priority": "Moderate",
+    "evidence_gap_note": "Cochrane systematic reviews and NIAMS provide moderate-quality evidence for aerobic, aquatic, and gradual resistance exercise in fibromyalgia. NCCIH notes that evidence for yoga specifically relieving fibromyalgia pain remains limited/uncertain."
+  },
+  {
+    "condition_id": "COND-25",
+    "condition_name": "Balance Problems and Fall Prevention",
+    "condition_category": "Other Physical Concerns",
+    "short_description": "Impaired postural stability or elevated fall risk (especially in older adults) addressed through multicomponent balance drills, lower-limb strengthening, Tai Chi, and supported standing stability exercises.",
+    "general_safety_note": "Always practice standing balance exercises next to a sturdy chair, kitchen counter, or wall for immediate hand support. Seek medical evaluation for sudden balance loss, vertigo, frequent falls, or medication-related dizziness before exercising unsupervised.",
+    "requires_medical_clearance_priority": "High",
+    "evidence_gap_note": "WHO, CDC, and NHS strongly support multicomponent balance, functional leg strength, and Tai Chi for fall prevention. Chair-supported yoga poses are helpful adaptations when performed with stable support."
+  },
+  {
+    "condition_id": "COND-26",
+    "condition_name": "Weight-related Health Concerns",
+    "condition_category": "Other Physical Concerns",
+    "short_description": "Inclusive, health-centred physical activity guidance supporting cardiometabolic fitness, joint protection, mobility, and daily energy across all body sizes—without restrictive targets or guaranteed weight-loss claims.",
+    "general_safety_note": "Focus on sustainable, joint-friendly movement that supports overall health, strength, and stamina regardless of scale changes. Start at a comfortable pace, choose supportive footwear, and consult a healthcare provider if you have co-existing joint pain, hypertension, sleep apnoea, or diabetes.",
+    "requires_medical_clearance_priority": "Standard",
+    "evidence_gap_note": "WHO and CDC guidelines strongly support regular aerobic activity, muscle-strengthening, aquatic exercise, and reducing sedentary time for cardiometabolic health across body weights. Evidence for yoga focuses on mobility, stress, and adherence rather than weight loss."
+  },
+  {
+    "condition_id": "COND-27",
+    "condition_name": "Posture-related Discomfort and Sedentary Lifestyle",
+    "condition_category": "Other Physical Concerns",
+    "short_description": "Musculoskeletal stiffness, upper-back rounding, and cardiometabolic risk linked to prolonged sitting; addressed by frequent movement breaks, thoracic/chest opening, neck retractions, and regular aerobic movement.",
+    "general_safety_note": "Even regular workouts do not fully offset 8+ hours of uninterrupted sitting; aim to stand or move gently every 30–60 minutes. Avoid forcing rigid \"military\" posture; focus on relaxed, varied movement throughout the day.",
+    "requires_medical_clearance_priority": "Standard",
+    "evidence_gap_note": "WHO guidelines strongly recommend limiting sedentary behaviour and replacing sitting with physical activity of any intensity; NHS sitting and desk-mobility routines provide practical clinical exercises for upper-back, hip, and neck stiffness."
+  }
+]
