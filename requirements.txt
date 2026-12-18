@@ -1,0 +1,13 @@
+# YogAlign – Python Dependencies
+# Tested on Windows with Python 3.13.3:
+#   streamlit==1.67.0, streamlit-webrtc==0.79.1, mediapipe==1.2.3,
+#   opencv-python-headless==5.1.0, numpy==2.5.4, pandas==3.1.1
+# Install with:  pip install -r requirements.txt
+
+streamlit>=1.40.0,<2.0.0
+streamlit-webrtc>=0.60.0,<1.0.0
+mediapipe>=0.10.14,<2.0.0
+opencv-python-headless>=4.8.0
+numpy>=1.24.0
+pandas>=2.0.0
+av>=12.0.0
