@@ -1,0 +1,46 @@
+﻿No,Exercise,Joint_or_Body_Line,Angle_Description,Target_Angle_deg,Acceptable_Range_deg,Cue,Dose
+0,General posture check,Ear-shoulder-hip-knee-ankle,"Body line (standing, side view)",180,175-180,Ear over shoulder over hip over knee over ankle in one vertical line,Check daily
+0,General posture check,Hip (seated),Torso to thigh,90,90-110,"Back supported, feet flat",Check every 30-45 min
+0,General posture check,Knee (seated),Thigh to shin,90,90-110,Feet flat on floor,Check every 30-45 min
+0,General posture check,Ankle (seated),Shin to foot,90,90-100,Feet flat on floor,Check every 30-45 min
+1,Chin tuck (wall),Head-neck,Neck line vs vertical (side view),0,0-5,"Ear over shoulder; head, shoulders, hips touch wall","10 reps, 5 sec hold"
+1,Chin tuck (wall),Cervical spine,Chin tilt down,0,0-5,"Glide chin straight back, do not nod","10 reps, 5 sec hold"
+2,Wall angel,Elbow,Forearm to upper arm,90,85-95,"Start position, back flat on wall",10 reps
+2,Wall angel,Shoulder (abduction),Upper arm from body at start,90,85-95,Elbows level with shoulders,10 reps
+2,Wall angel,Shoulder (end range),Upper arm from body overhead,165,160-170,Slide up without arching lower back,10 reps
+2,Wall angel,Lumbar spine,Gap between lower back and wall (neutral),0,0-5,Keep ribs down,10 reps
+3,Cat-cow,Hip,Thigh to torso (all fours),90,85-95,Hips over knees,10 slow reps
+3,Cat-cow,Shoulder,Arm to torso (all fours),90,85-95,Shoulders over wrists,10 slow reps
+3,Cat-cow,Knee,Thigh to shin,90,85-95,Knees under hips,10 slow reps
+3,Cat-cow,Spine (cat),Rounded flexion curve,150,140-160,"Round up gently, pain-free",10 slow reps
+3,Cat-cow,Spine (cow),Gentle extension curve,190,185-200,"Dip belly gently, do not overarch",10 slow reps
+4,Bird dog,Hip (extended leg),Torso to raised leg,180,175-185,Leg level with back,"8 per side, 3 sec hold"
+4,Bird dog,Shoulder (raised arm),Torso to raised arm,180,170-180,Arm level with back,"8 per side, 3 sec hold"
+4,Bird dog,Spine,"Back line (flat, parallel to floor)",180,175-180,No sagging or rotating hips,"8 per side, 3 sec hold"
+4,Bird dog,Hip (support leg),Thigh to torso,90,85-95,Support knee under hip,"8 per side, 3 sec hold"
+5,Forearm plank,Elbow,Upper arm to forearm,90,85-95,Elbows under shoulders,3 x 15-30 sec
+5,Forearm plank,Body line,Shoulder-hip-ankle,180,170-180,No sagging or piking,3 x 15-30 sec
+5,Forearm plank,Hip,Torso to thigh,180,170-180,Squeeze glutes,3 x 15-30 sec
+6,Glute bridge,Knee,Thigh to shin,90,80-100,"Feet flat, hip-width apart","12 reps, 3 sec hold"
+6,Glute bridge,Body line (top),Shoulder-hip-knee,180,170-180,"Lift hips, do not overarch","12 reps, 3 sec hold"
+6,Glute bridge,Hip (top),Torso to thigh,180,170-180,"Squeeze glutes, hold 3 sec","12 reps, 3 sec hold"
+7,Kneeling hip flexor stretch,Front knee,Thigh to shin,90,85-95,Knee over ankle,30 sec per side
+7,Kneeling hip flexor stretch,Back knee,Thigh to shin (on floor),90,85-95,Pad under knee,30 sec per side
+7,Kneeling hip flexor stretch,Pelvis/torso,Torso vs vertical,0,0-5,"Tuck tailbone, stay upright",30 sec per side
+8,Doorway chest stretch,Elbow,Upper arm to forearm,90,85-95,Forearms on door frame,30 sec x 2
+8,Doorway chest stretch,Shoulder,Upper arm from body (level with shoulder),90,85-95,Upper arms level with shoulders,30 sec x 2
+8,Doorway chest stretch,Torso,Lean vs vertical,10,5-15,Lean through gently,30 sec x 2
+9,Prone Y-T-W,Shoulder (Y),Arm from body,135,130-140,"Thumbs up, lift arms slightly",8 reps of each
+9,Prone Y-T-W,Shoulder (T),Arm from body,90,85-95,Arms out to sides,8 reps of each
+9,Prone Y-T-W,Shoulder (W),Upper arm from body,45,40-50,Pull shoulder blades together,8 reps of each
+9,Prone Y-T-W,Elbow (W),Upper arm to forearm,90,85-95,Elbows bent,8 reps of each
+9,Prone Y-T-W,Neck,Neck line vs spine,180,175-180,"Look at floor, long neck",8 reps of each
+10,Cobra (low),Elbow,Upper arm to forearm,90,85-100,Hands under shoulders,5 x 10 sec
+10,Cobra (low),Spine (chest lift),Chest lift from floor,25,20-30,"Lift only slightly, hips stay down",5 x 10 sec
+10,Cobra (low),Neck,Neck line vs spine,180,175-180,Keep neck long,5 x 10 sec
+11,Wall sit,Hip,Torso to thigh,90,85-100,Back flat on wall,3 x 20-30 sec
+11,Wall sit,Knee,Thigh to shin,90,85-100,Knees above ankles,3 x 20-30 sec
+11,Wall sit,Shin,Shin vs floor,90,85-95,Shins vertical,3 x 20-30 sec
+12,Band pull-apart (or towel),Shoulder (start),Arms from torso,90,85-95,Arms straight out in front,12 reps
+12,Band pull-apart (or towel),Elbow,Upper arm to forearm,180,170-180,Arms straight,12 reps
+12,Band pull-apart (or towel),Shoulder (end),Arms from torso (sideways),90,85-100,"Squeeze shoulder blades, ribs down",12 reps
