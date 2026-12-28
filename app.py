@@ -34,7 +34,7 @@ st.sidebar.markdown(
 )
 
 # Handle navigation from home page buttons
-nav_options = ["🏠 Home", "💊 Yoga Recommendations", "📷 AI Posture Monitoring", "ℹ️ About Project"]
+nav_options = ["🏠 Home", "💊 Yoga Recommendations", "📷 AI Posture Monitoring", "ℹ️ About app"]
 nav_target = st.session_state.pop("nav_target", None)
 default_index = nav_options.index(nav_target) if nav_target in nav_options else 0
 
