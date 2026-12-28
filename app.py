@@ -55,6 +55,6 @@ elif page == "💊 Yoga Recommendations":
 elif page == "📷 AI Posture Monitoring":
     from pages.posture_monitoring import render_posture_monitoring
     render_posture_monitoring()
-elif page == "ℹ️ About Project":
+elif page == "ℹ️ About app":
     from pages.about import render_about
     render_about()
